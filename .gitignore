@@ -1,0 +1,26 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (large)
+data/raw/
+data/frames/
+data/datasets/
+*.mp4
+*.mov
+*.avi
+
+# Outputs
+outputs/
+runs/
+
+# Model weights
+*.pt
+*.onnx
+
+# Secrets and OS files
+.env
+.DS_Store
